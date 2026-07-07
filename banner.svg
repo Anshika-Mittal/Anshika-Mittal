@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 240" width="100%" height="100%">
+  <!-- Definitions for gradients and patterns -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+
+    <!-- Glowing Radial Gradients -->
+    <radialGradient id="rightGlow" cx="75%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.2"/>
+      <stop offset="60%" stop-color="#3b82f6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow" cx="15%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0b0f19" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Dot Grid Pattern -->
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#3b82f6" fill-opacity="0.08"/>
+    </pattern>
+
+    <!-- Glow Filter for Nodes -->
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="830" height="240" fill="url(#bgGradient)" />
+
+  <!-- Radial Glow overlays -->
+  <rect width="830" height="240" fill="url(#rightGlow)" />
+  <rect width="830" height="240" fill="url(#leftGlow)" />
+
+  <!-- Grid overlay -->
+  <rect width="830" height="240" fill="url(#dotGrid)" />
+
+  <!-- Left Side: Typography and Details -->
+  <!-- Name -->
+  <text x="60" y="95" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-weight="800" font-size="36" fill="#ffffff" letter-spacing="1.5">ANSHIKA MITTAL</text>
+  
+  <!-- Subtitle / Focus -->
+  <text x="60" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-weight="600" font-size="16" fill="#a78bfa" letter-spacing="0.5">Machine Learning Engineer &amp; Backend Developer</text>
+  
+  <!-- Status Badge / Tag -->
+  <g transform="translate(60, 155)">
+    <rect width="210" height="28" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4.5" fill="#10b981"/>
+    <text x="30" y="18" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, Courier, monospace" font-size="11" font-weight="600" fill="#94a3b8">B.Tech CSE | VIT Bhopal</text>
+  </g>
+
+  <!-- Right Side: Abstract Constellation (ML / Connection Graph) -->
+  <g stroke="#6366f1" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="3 3">
+    <line x1="660" y1="65" x2="720" y2="85"/>
+    <line x1="720" y1="85" x2="680" y2="155"/>
+    <line x1="680" y1="155" x2="610" y2="125"/>
+    <line x1="610" y1="125" x2="660" y2="65"/>
+    <line x1="660" y1="65" x2="740" y2="135"/>
+    <line x1="720" y1="85" x2="770" y2="105"/>
+    <line x1="740" y1="135" x2="680" y2="155"/>
+    <line x1="740" y1="135" x2="770" y2="105"/>
+  </g>
+
+  <!-- Glowing Nodes on top of lines -->
+  <g>
+    <!-- Purple Nodes -->
+    <circle cx="660" cy="65" r="5" fill="#8b5cf6" filter="url(#glow)"/>
+    <circle cx="680" cy="155" r="6.5" fill="#6366f1" filter="url(#glow)"/>
+    <circle cx="740" cy="135" r="5" fill="#a78bfa" filter="url(#glow)"/>
+    <!-- Blue/Cyan Nodes -->
+    <circle cx="720" cy="85" r="6" fill="#3b82f6" filter="url(#glow)"/>
+    <circle cx="610" cy="125" r="5" fill="#60a5fa" filter="url(#glow)"/>
+    <circle cx="770" cy="105" r="4" fill="#38bdf8" filter="url(#glow)"/>
+  </g>
+</svg>
