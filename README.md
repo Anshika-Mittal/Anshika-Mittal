@@ -1,5 +1,5 @@
 <p align="center">  
-  <img src="./media/banner.svg" alt="Anshika Mittal Banner" width="100%" />
+  <img src="./banner.svg" alt="Anshika Mittal Banner" width="100%" />
 </p>
 
 <div align="center">
