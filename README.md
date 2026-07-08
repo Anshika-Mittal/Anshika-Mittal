@@ -128,14 +128,14 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 <!-- Align stats side-by-side inside HTML tables for a clean visual look -->
 <table border="0">
-  <tr>
+  <!-- <tr>
     <td align="center" width="50%">
       <img src="https://github-readme-stats.vercel.app/api?username=Anshika-Mittal&show_icons=true&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's GitHub Stats" width="100%"/>
     </td>
     <td align="center" width="50%">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshika-Mittal&layout=compact&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's Top Languages" width="100%"/>
     </td>
-  </tr>
+  </tr> -->
   <tr>
     <td align="center" width="50%">
       <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anshika-Mittal&theme=tokyonight&background=0b0f19&title=8b5cf6&ring=3b82f6&fire=3b82f6&curr_streak_num=3b82f6&sideNums=94a3b8&sideLabels=94a3b8&dates=94a3b8&hide_border=true" alt="GitHub Streak Stats" width="100%"/>
@@ -146,9 +146,9 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
   </tr>
 </table>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Anshika-Mittal&theme=dracula&no-bg=true&no-frame=true" alt="GitHub Trophies" />
-</p>
+</p> -->
 
 ---
 
