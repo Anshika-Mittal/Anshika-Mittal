@@ -4,7 +4,7 @@
 
 <div align="center">
   <!-- Visitor Counter -->
-  <img src="https://komarev.com/ghpvc/?username=[Anshika-Mittal]&label=PROFILE+VIEWS&color=6366f1&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Anshika-Mittal&label=PROFILE+VIEWS&color=6366f1&style=flat-square" alt="Profile Views" />
 </div>
 
 ---
@@ -130,24 +130,24 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 <table border="0">
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=[Anshika-Mittal]&show_icons=true&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's GitHub Stats" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Anshika-Mittal&show_icons=true&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's GitHub Stats" width="100%"/>
     </td>
     <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[Anshika-Mittal]&layout=compact&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's Top Languages" width="100%"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anshika-Mittal&layout=compact&theme=tokyonight&bg_color=0b0f19&title_color=8b5cf6&text_color=94a3b8&icon_color=3b82f6&border_color=1e293b&hide_border=true" alt="Anshika's Top Languages" width="100%"/>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=[Anshika-Mittal]&theme=tokyonight&background=0b0f19&title=8b5cf6&ring=3b82f6&fire=3b82f6&curr_streak_num=3b82f6&sideNums=94a3b8&sideLabels=94a3b8&dates=94a3b8&hide_border=true" alt="GitHub Streak Stats" width="100%"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anshika-Mittal&theme=tokyonight&background=0b0f19&title=8b5cf6&ring=3b82f6&fire=3b82f6&curr_streak_num=3b82f6&sideNums=94a3b8&sideLabels=94a3b8&dates=94a3b8&hide_border=true" alt="GitHub Streak Stats" width="100%"/>
     </td>
     <td align="center" width="50%">
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=[Anshika-Mittal]&theme=github-dark-custom&bg_color=0b0f19&color=8b5cf6&line=3b82f6&point=6366f1&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
+      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Anshika-Mittal&theme=github-dark-custom&bg_color=0b0f19&color=8b5cf6&line=3b82f6&point=6366f1&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=[Anshika-Mittal]&theme=dracula&no-bg=true&no-frame=true" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Anshika-Mittal&theme=dracula&no-bg=true&no-frame=true" alt="GitHub Trophies" />
 </p>
 
 ---
@@ -174,6 +174,6 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 ### ⚡ Fun Facts & Motto
 
 - **Motto:** *"The best way to predict the future is to build it. Step-by-step, model-by-model."*
-- 🎷 I play the **flute** to relax and practice mental concentration.
-- 🥋 Practiced **Judo**, which taught me the principle of maximum efficiency with minimum effort.
+- I play the **flute** to relax and practice mental concentration.
+- Practiced **Judo**, which taught me the principle of maximum efficiency with minimum effort.
 <!-- - 🇪🇸 *¿Hablas español?* I can converse at a basic level thanks to my consecutive **1,000+ day Duolingo streak**! -->
