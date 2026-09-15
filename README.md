@@ -9,15 +9,15 @@
 
 ---
 
-### 👋 About Me
+###  About Me
 
 I am an analytical and results-driven **Computer Science & Engineering student** at **VIT Bhopal University** (9.45 CGPA) specializing in E-Commerce Technology. My engineering focus lies at the intersection of **Machine Learning** and **Backend Systems**—building robust APIs, preprocessing complex datasets and training models that solve business problems.
 
 As an engineer, I prioritize writing clean, maintainable code and building efficient data pipelines.
 
-- 🎓 **Education:** B.Tech in Computer Science and Engineering (Spec. E-Commerce Technology) | **VIT Bhopal University** (Current CGPA: **9.45/10**)
-- 💡 **Core Focus:** Data Preprocessing, Feature Engineering, Model Deployment
-- 🌎 **Languages:** English, Hindi, and maintaining a **1000+ day streak learning Spanish** on Duolingo!
+-  **Education:** B.Tech in Computer Science and Engineering (Spec. E-Commerce Technology) | **VIT Bhopal University** (Current CGPA: **9.46/10**)
+-  **Core Focus:** Data Preprocessing, Feature Engineering, Model Deployment
+-  **Languages:** English, Hindi, and maintaining a **1000+ day streak learning Spanish** on Duolingo!
 
 ---
 
@@ -28,14 +28,14 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 <table>
   <tr>
     <td valign="top" width="50%">
-      <strong>💻 Languages & Core</strong><br/>
+      <strong> Languages & Core</strong><br/>
       <img src="https://img.shields.io/badge/C++-2563eb?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
       <img src="https://img.shields.io/badge/Python-2563eb?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/JavaScript-2563eb?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
       <img src="https://img.shields.io/badge/SQL-2563eb?style=flat-square&logo=databricks&logoColor=white" alt="SQL" />
     </td>
     <td valign="top" width="50%">
-      <strong>🧠 Machine Learning & Data</strong><br/>
+      <strong> Machine Learning & Data</strong><br/>
       <img src="https://img.shields.io/badge/Scikit--learn-4f46e5?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
       <img src="https://img.shields.io/badge/XGBoost-4f46e5?style=flat-square" alt="XGBoost" />
       <img src="https://img.shields.io/badge/Pandas-4f46e5?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
@@ -67,7 +67,7 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 #### 1. Customer Churn Prediction Dashboard 
 <!-- | [Codebase](https://github.com/[YOUR_GITHUB_USERNAME]/customer-churn-dashboard) -->
@@ -100,7 +100,7 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 ---
 
-### 🏆 Key Achievements & Milestones
+###  Key Achievements & Milestones
 
 <!-- *   **Salesforce AgentBlazer Champion**
     *   Recognized for competency in building and implementing Salesforce-based AI Agent systems and prompt designs. -->
@@ -113,18 +113,18 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 ---
 
-### 📜 Certifications & Continuous Learning
+###  Certifications & Continuous Learning
 
-*   🛡️ **SC-900: Microsoft Security, Compliance, and Identity Fundamentals**
-*   🍃 **Building AI Agents with MongoDB** — *MongoDB*  
-*   🔌 **Postman API Fundamentals Student Expert** — *Postman*
-*   📊 **Marketing Management - II** — *NPTEL SWAYAM* — **[Among Top 1%]**
-*   🎓 **Deep Learning** — *NPTEL SWAYAM (IIT Ropar)* — **[Among Top 5%]**
-*   🏭 **Industrial IoT Markets and Security** — *Coursera*
+*    **SC-900: Microsoft Security, Compliance, and Identity Fundamentals**
+*    **Building AI Agents with MongoDB** — *MongoDB*  
+*    **Postman API Fundamentals Student Expert** — *Postman*
+*    **Marketing Management - II** — *NPTEL SWAYAM* — **[Among Top 1%]**
+*    **Deep Learning** — *NPTEL SWAYAM (IIT Ropar)* — **[Among Top 5%]**
+*    **Industrial IoT Markets and Security** — *Coursera*
 
 ---
 
-### 📊 GitHub Activity & Metrics
+###  GitHub Activity & Metrics
 
 <!-- Align stats side-by-side inside HTML tables for a clean visual look -->
 <table border="0">
@@ -152,7 +152,7 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 ---
 
-### 🤝 Connect With Me
+###  Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anshika-mittal-in/" target="_blank">
@@ -171,7 +171,7 @@ I believe in utilizing the right tools for the job. Below is my specialized tech
 
 ---
 
-### ⚡ Fun Facts & Motto
+###  Fun Facts & Motto
 
 - **Motto:** *"The best way to predict the future is to build it. Step-by-step, model-by-model."*
 - I play the **flute** to relax and practice mental concentration.
